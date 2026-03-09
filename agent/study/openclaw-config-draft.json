@@ -1,0 +1,42 @@
+{
+  "agents": {
+    "list": [
+      {
+        "id": "study",
+        "name": "学习助手",
+        "workspace": "~/.openclaw/workspace-study",
+        "model": {
+          "primary": "anthropic/claude-opus-4-6"
+        },
+        "tools": {
+          "allow": [
+            "read",
+            "write"
+          ],
+          "deny": [
+            "git",
+            "exec"
+          ]
+        }
+      }
+    ]
+  },
+  "channels": {
+    "feishu": {
+      "accounts": {
+        "study": {
+          "enabled": true,
+          "name": "study",
+          "appId": "${FEISHU_APP_ID_STUDY}",
+          "appSecret": "${FEISHU_APP_SECRET_STUDY}",
+          "domain": "feishu",
+          "connectionMode": "websocket",
+          "dmPolicy": "open",
+          "allowFrom": [
+            "*"
+          ]
+        }
+      }
+    }
+  }
+}

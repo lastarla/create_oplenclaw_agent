@@ -1,0 +1,151 @@
+{
+  "agents": {
+    "list": [
+      {
+        "id": "captain",
+        "default": true,
+        "name": "项目经理",
+        "workspace": "~/.openclaw/workspace-captain",
+        "groupChat": {
+          "mentionPatterns": [
+            "@?captain\\b",
+            "项目经理"
+          ]
+        },
+        "model": {
+          "primary": "glm/GLM-4.7-Flash"
+        },
+        "tools": {
+          "allow": [
+            "read",
+            "sessions_send"
+          ],
+          "deny": [
+            "git"
+          ]
+        }
+      },
+      {
+        "id": "product",
+        "name": "产品经理",
+        "workspace": "~/.openclaw/workspace-product",
+        "groupChat": {
+          "mentionPatterns": [
+            "@?product\\b",
+            "产品经理"
+          ]
+        },
+        "model": {
+          "primary": "glm/GLM-4.7-Flash"
+        },
+        "tools": {
+          "allow": [
+            "read",
+            "write"
+          ],
+          "deny": [
+            "git",
+            "exec"
+          ]
+        }
+      },
+      {
+        "id": "architect",
+        "name": "技术负责人",
+        "workspace": "~/.openclaw/workspace-architect",
+        "groupChat": {
+          "mentionPatterns": [
+            "@?architect\\b",
+            "技术负责人"
+          ]
+        },
+        "model": {
+          "primary": "glm/GLM-4.7-Flash"
+        },
+        "tools": {
+          "allow": [
+            "read",
+            "write"
+          ],
+          "deny": [
+            "git"
+          ]
+        }
+      },
+      {
+        "id": "developer",
+        "name": "开发工程师",
+        "workspace": "~/.openclaw/workspace-developer",
+        "groupChat": {
+          "mentionPatterns": [
+            "@?developer\\b",
+            "开发工程师"
+          ]
+        },
+        "model": {
+          "primary": "glm/GLM-4.7-Flash"
+        },
+        "tools": {
+          "allow": [
+            "read",
+            "write",
+            "exec",
+            "git"
+          ],
+          "deny": [
+            "browser"
+          ]
+        }
+      },
+      {
+        "id": "tester",
+        "name": "测试工程师",
+        "workspace": "~/.openclaw/workspace-tester",
+        "groupChat": {
+          "mentionPatterns": [
+            "@?tester\\b",
+            "测试工程师"
+          ]
+        },
+        "model": {
+          "primary": "glm/GLM-4.7-Flash"
+        },
+        "tools": {
+          "allow": [
+            "read",
+            "exec",
+            "browser"
+          ],
+          "deny": [
+            "write",
+            "git"
+          ]
+        }
+      },
+      {
+        "id": "devops",
+        "name": "运维工程师",
+        "workspace": "~/.openclaw/workspace-devops",
+        "groupChat": {
+          "mentionPatterns": [
+            "@?devops\\b",
+            "运维工程师",
+            "发布工程师"
+          ]
+        },
+        "model": {
+          "primary": "glm/GLM-4.7-Flash"
+        },
+        "tools": {
+          "allow": [
+            "read",
+            "exec"
+          ],
+          "deny": [
+            "git"
+          ]
+        }
+      }
+    ]
+  }
+}
